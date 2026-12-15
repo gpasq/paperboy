@@ -9,6 +9,12 @@ A macOS menu bar app that shows Bing homepage images, from today's back to 2010,
 
 Requires macOS 14+ and Xcode or the Xcode Command Line Tools. With only the Command Line Tools installed, `build.sh` builds against the newest macOS 26 SDK, because the macOS 27 SDK there lacks the SwiftUI macro plugin. Set `SDKROOT` to override this.
 
+## Installer
+
+    scripts/make-dmg.sh   # builds build/Paperboy-<version>.dmg
+
+This makes the universal, signed and notarized disk image offered on [tecnicl.com/paperboy](https://www.tecnicl.com/paperboy/). It needs a Developer ID certificate and stored notarytool credentials; see the top of the script.
+
 ## Features
 
 - **Recent** tab: thumbnail grid of the last ~15 days of Bing images with title and caption
